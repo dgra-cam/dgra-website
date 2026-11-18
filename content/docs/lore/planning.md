@@ -87,10 +87,11 @@ payments to the councils. A few examples:
 
 * **Affordable housing**: 40% of the homes are to be affordable, with the mix
   of tenures set out in the agreement.
-* **Schools**: the developer must transfer a serviced site for a primary school
-  to the County Council. It must also prepare the transfer of a secondary
-  school site by the 450th home occupied (or when the school gets permission,
-  if later).
+* **Schools**: the developer must transfer a serviced site (with access and
+  utilities connected) for a primary school to the County Council. It must also
+  prepare the transfer of a serviced site for a secondary school site by the
+  450th home occupied or when the school gets planning permission, whichever
+  comes later.
 * **Community facilities**: the agreement provides for a community building, a
   library and a health centre in the local centre. For example, the community
   café was originally due before the 101st home was occupied. A deed of
