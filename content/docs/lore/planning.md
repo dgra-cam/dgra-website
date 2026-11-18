@@ -179,19 +179,6 @@ application.
 | [21/03619/REM][21/03619/REM] | Housing phases BDW5 and BDW6 (410 homes) and allotments |
 | [22/05585/FUL][22/05585/FUL] | Sports pavilion in the Central Park |
 
-### Darwin Green 2 and 3
-
-Darwin Green 2 and 3 are the next phases, in South Cambridgeshire, between
-Darwin Green 1 and the A14, and include a country park.
-
-| Document reference | Description |
-|---|---|
-| [22/02528/OUT][22/02528/OUT] | **Outline permission** for up to 1,000 homes, a secondary school, a primary school, community facilities, shops, and open space. The councils did not decide the application in time, and the developer appealed. The Secretary of State allowed the appeal on 25 September 2024 ([appeal APP/W0530/W/23/3328390][appeal]). The decision and the inspector's report are on the Planning Inspectorate's website. |
-
-As of this writing, detailed (reserved matters) applications for the parcels of
-Darwin Green 2 and 3 are being submitted. Search the portal for "Darwin Green"
-to find the most recent ones.
-
 ### King's Court
 
 King's Court was built under the name "NIAB frontage land", on Huntingdon Road.
@@ -203,6 +190,20 @@ permissions and S106 agreements.
 | [C/03/0282][C/03/0282] | **Outline permission** for residential development (November 2004). The S106 agreement (7 October 2004) and its later variations are filed here. |
 | [07/1124/REM][07/1124/REM] | Reserved matters for 187 homes, mostly flats (November 2008) |
 | [13/1268/NMA][13/1268/NMA] | Non-material amendment to the reserved matters |
+
+### Darwin Green 2 and 3
+
+Darwin Green 2 and 3 are the next phases after Darwin Green 1, in South
+Cambridgeshire. The development is located between Darwin Green 1 and the A14,
+and will include a country park.
+
+| Document reference | Description |
+|---|---|
+| [22/02528/OUT][22/02528/OUT] | **Outline permission** for up to 1,000 homes, a secondary school, a primary school, community facilities, shops, and open space. The councils did not decide the application in time, and the developer appealed. The Secretary of State allowed the appeal on 25 September 2024 ([appeal APP/W0530/W/23/3328390][appeal]). The decision and the inspector's report are on the Planning Inspectorate's website. |
+
+As of this writing, detailed (reserved matters) applications for the parcels of
+Darwin Green 2 and 3 are being submitted. Search the portal for "Darwin Green"
+to find the most recent ones.
 
 ## Policy documents
 
