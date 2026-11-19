@@ -234,13 +234,13 @@ Water.
 
 ## Dates of next meetings
 
-**All at 11:00 am**, Wednesday at Darwin Green Community Rooms:
+All on Wednesdays, at Darwin Green Community Rooms, for 90 minutes:
 
-- **16 December 2026**
-- 10 February 2027
-- 24 March 2027
-- 12 May 2027
-- 7 July 2027
+- **16 December 2026, 12:30 pm** (:warning: _Mind the updated time!_)
+- 10 February 2027, 11:00 am
+- 24 March 2027, 11:00 am
+- 12 May 2027, 11:00 am
+- 7 July 2027, 11:00 am
 
 :calendar: [Add these dates to calendar](next_meeting.ics)
 
