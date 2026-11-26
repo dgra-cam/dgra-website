@@ -32,7 +32,7 @@ NHS Centre
 : Unknown. Fit-out contract work expected to start in summer 2026.
 
 Retail units on the Plaza
-: Sale of the retail units estimated for the end of 2026.
+: Salue and operation of the retail units estimated for 2027.
 
 Sports Pavilion
 : Transfer to City Council estimated for Autumn 2026.
@@ -41,7 +41,7 @@ Allotments (Parcel BDW2)
 : Transfer to City Council estimated for Autumn 2026.
 
 Connection path between Darwin Green and Franklin Gardens
-: Unknown. The work on BDW4 must progress further for the path to open.
+: Barratt anticipates it to open by late 2027 / early 2028.
 
 Livies Kinder Café
 : Unknown. The project received planning permission in July 2025. Check out
