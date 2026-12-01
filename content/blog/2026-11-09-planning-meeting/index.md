@@ -236,7 +236,7 @@ Water.
 
 All on Wednesdays, at Darwin Green Community Rooms, for 90 minutes:
 
-- **16 December 2026, 12:30 pm** (:warning: _Mind the updated time!_)
+- **16 December 2026, 12:00 pm** (:warning: _Mind the updated time!_)
 - 10 February 2027, 11:00 am
 - 24 March 2027, 11:00 am
 - 12 May 2027, 11:00 am
