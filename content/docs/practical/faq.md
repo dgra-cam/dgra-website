@@ -23,16 +23,16 @@ See the [dedicated page]({{< ref "/docs/practical/contact/" >}}).
 ### When do facilities open?
 
 Estimates are usually provided by Barratt, the developer, during the North West
-and West Cambridge Community Forums. _Last updated in June 2026._
+and West Cambridge Community Forums. _Last updated in December 2026._
 
 Library
-: Estimated opening time: late 2026 or early 2027
+: Estimated opening time: summer 2027.
 
 NHS Centre
-: Unknown. Fit-out contract work expected to start in summer 2026.
+: Detailed design and lease with the NHS to be done. Opening hoped for 2028.
 
 Retail units on the Plaza
-: Salue and operation of the retail units estimated for 2027.
+: Sale and operation of the retail units estimated for 2027.
 
 Sports Pavilion
 : Transfer to City Council estimated for Autumn 2026.
@@ -44,18 +44,21 @@ Connection path between Darwin Green and Franklin Gardens
 : Barratt anticipates it to open by late 2027 / early 2028.
 
 Livies Kinder Café
-: Unknown. The project received planning permission in July 2025. Check out
-[the Livies' website][livies] for the latest information.
+: Start of work hoped for April 2028. Check out [the Livies' website][livies]
+for the latest information.
 
 Potential primary school in Darwin Green 1
-: Unknown. Pending a decision from the Department of Education about what to do
-with the site.
+: Unknown. Pending a decision from the Department for Education about what to
+do with the site.
+
+Supermarket
+: Unknown. Barratt mentioned advanced discussions with a major supermarket
+operator and hopes for a planning application in 2027.
 
 Secondary school in Darwin Green 2
-: [After 2028][school_bbc], no timeline at the moment
+: Unknown. Not before autumn 2029
 
 [livies]: https://www.livies.co.uk/
-[school_bbc]: https://www.bbc.co.uk/news/articles/c9dwe009djzo
 
 ### When is the work expected to be completed?
 
@@ -63,13 +66,13 @@ Phase 1 (parcel BDW1), local centre
 : Complete
 
 Phase 2 (parcel BDW2)
-: In progress, to be completed in 2026
+: In progress, to be completed late 2027
 
 Phase 3 (parcel BDW4)
-: In progress, to be completed in 2027
+: In progress, to be completed around mid-2028
 
 Phase 4 (parcel BDW3)
-: Due to start in summer 2026
+: In progress, to be completed in 2029
 
 The site should be complete by the end of 2031.
 

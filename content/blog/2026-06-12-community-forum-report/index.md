@@ -7,7 +7,7 @@ linkTitle: "Community Forum (June '26)"
 description: "Updates on Darwin Green, the library, Eddington, and community activities"
 author: Quentin
 resources:
-  - src: "**meeting*.jpg"
+  - src: "**meeting*.png"
     params:
       byline: "A Community Forum meeting, generated with ChatGPT"
 summary: >
